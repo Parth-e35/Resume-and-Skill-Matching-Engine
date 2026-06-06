@@ -1,0 +1,37 @@
+Role,Skill Category,Skills
+Digital Marketing Intern,Core Marketing,SEO; SEM; Content Marketing; Email Marketing
+Digital Marketing Intern,Social Media,Social Media Management; Meta Ads; Google Ads; Influencer Marketing
+Digital Marketing Intern,Tools,Google Analytics; Google Ads; Meta Ads Manager; Canva
+Digital Marketing Intern,Content,Copywriting; Blogging; Keyword Research
+Digital Marketing Intern,Technical Basics,HTML; CSS; WordPress
+Digital Marketing Intern,Soft Skills,Creativity; Communication; Trend Awareness
+,,
+Graphic Design Intern,Design Fundamentals,Color Theory; Typography; Layout Design
+Graphic Design Intern,Tools,Photoshop; Illustrator; Canva; Figma
+Graphic Design Intern,UI/UX Basics,Wireframing; Prototyping
+Graphic Design Intern,Visual Content,Social Media Creatives; Branding; Posters
+Graphic Design Intern,Advanced,After Effects; Motion Graphics
+Graphic Design Intern,Soft Skills,Creativity; Attention to Detail
+,,
+Web Development Intern,Frontend,HTML; CSS; JavaScript
+Web Development Intern,Frameworks,React; Bootstrap; Tailwind
+Web Development Intern,Backend Basics,Node.js; Express
+Web Development Intern,Database,MongoDB; MySQL
+Web Development Intern,Tools,Git; GitHub; VS Code
+Web Development Intern,Other,Responsive Design; API Integration
+Web Development Intern,Soft Skills,Problem Solving; Debugging
+,,
+Data Analytics Intern,Programming,Python; R
+Data Analytics Intern,Data Handling,Pandas; NumPy
+Data Analytics Intern,Visualization,Power BI; Tableau; Matplotlib
+Data Analytics Intern,Database,SQL
+Data Analytics Intern,Statistics,Descriptive Statistics; Hypothesis Testing
+Data Analytics Intern,Tools,Excel; Jupyter Notebook
+Data Analytics Intern,Soft Skills,Analytical Thinking; Attention to Detail
+,,
+HR/Operations Intern,HR Core,Recruitment; Onboarding; Employee Engagement
+HR/Operations Intern,Operations,Process Management; Documentation
+HR/Operations Intern,Tools,Excel; HRMS Tools
+HR/Operations Intern,Communication,Email Writing; Interview Coordination
+HR/Operations Intern,Analytics,Reporting; Data Handling
+HR/Operations Intern,Soft Skills,Communication; Organization; Multitasking
